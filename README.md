@@ -1,0 +1,2 @@
+# Sovol_SV06_BTT_Octopus_Pro_V1.1_H723
+Sovol_SV06_BTT_Octopus_Pro_V1.1_H723 Klipper Config
